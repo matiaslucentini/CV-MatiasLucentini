@@ -1,0 +1,43 @@
+:root {
+  --color-fondo: rgb(13, 17, 23);
+  --color-texto: #EDEDED;
+  --color-primario: rgb(0, 255, 255);     /* Cian neón */
+  --color-secundario: rgb(255, 0, 255);   /* Violeta neón */
+  --color-acento: rgb(0, 255, 128);       /* Verde lima */}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--color-fondo);
+  color: var(--color-texto);
+  line-height: 1.6;
+  padding: 0 20px;}
+
+.name {
+      display: flex;
+      align-items: center; /* Alinea verticalmente */
+      gap: 40px; /* Espacio entre imagen y texto */
+    }
+
+.img-ml {
+      width: 200px;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 50%; /* Hace la imagen redonda */
+    }
+
+h1 {
+      font-size: 50px;
+      color: var(--color-primario);
+      margin: 0;
+      line-height: 1.4;
+    }
+
+.escalonado{
+      display: block;
+      text-indent: 40px; /* Indentación para "Lucentini" */}
+body {
+      background-color: #1a1a1a;
+      color: white;
+      font-family: sans-serif;
+      padding: 30px;
+    }
